@@ -1,6 +1,6 @@
 name = "gmlewis/base64"
 
-version = "0.16.15"
+version = "0.16.16"
 
 readme = "README.md"
 
